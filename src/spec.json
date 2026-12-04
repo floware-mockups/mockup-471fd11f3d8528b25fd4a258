@@ -1,12 +1,12 @@
 {
-  "title": "Gestione dei rimborsi mensa",
-  "description": "Elenco delle richieste, conferma delle assenze da parte della cooperativa e calcolo del rimborso. Ogni domanda riceve una risposta entro 30 giorni.",
+  "title": "Gestione dei rimborsi della retta dell’asilo nido",
+  "description": "Elenco delle richieste, conferma delle assenze da parte della cooperativa e calcolo del rimborso della retta dell’asilo nido. Ogni domanda riceve una risposta entro 30 giorni.",
   "accent": "indigo",
   "pages": [
     {
       "id": "richieste-rimborso",
       "title": "Richieste di rimborso",
-      "description": "Controlla le domande, le scadenze e i dati confermati dalla cooperativa. Il rimborso è pari al 50% della tariffa se l'alunno è assente per malattia per almeno metà del mese.",
+      "description": "Controlla le domande di rimborso della retta dell’asilo nido, le scadenze e i dati confermati dalla cooperativa. Il rimborso è pari al 50% della retta se l’alunno è assente per malattia per almeno metà del mese.",
       "metrics": [
         {
           "label": "Domande da controllare",
@@ -32,7 +32,7 @@
         "Scuola",
         "Mese richiesto",
         "Assenze confermate",
-        "Rimborso",
+        "Rimborso retta",
         "Stato"
       ],
       "rows": [
@@ -124,14 +124,16 @@
         "Scuola",
         "Mese richiesto",
         "Assenze confermate",
-        "Rimborso",
+        "Rimborso retta",
         "Stato"
-      ]
+      ],
+      "chartColumn": 7,
+      "view": "kanban"
     },
     {
       "id": "conferme-cooperativa",
       "title": "Conferme della cooperativa",
-      "description": "Invia la richiesta di verifica e registra la risposta sulle presenze e sulle assenze per malattia.",
+      "description": "Invia la richiesta di verifica alla cooperativa dell’asilo nido e registra la risposta sulle presenze e sulle assenze per malattia, per le domande di rimborso della retta.",
       "metrics": [
         {
           "label": "Da inviare",
@@ -252,7 +254,7 @@
     {
       "id": "andamento-rimborsi",
       "title": "Andamento dei rimborsi",
-      "description": "Confronta le richieste ricevute e quelle accolte mese per mese, insieme agli importi calcolati.",
+      "description": "Confronta le richieste di rimborso della retta dell’asilo nido ricevute e accolte mese per mese, insieme agli importi calcolati.",
       "metrics": [
         {
           "label": "Richieste ricevute",
@@ -273,8 +275,8 @@
         "Richieste accolte",
         "Richieste non accolte",
         "In attesa di conferma",
-        "Importo accolto",
-        "Tariffa di riferimento",
+        "Importo rimborsi retta",
+        "Retta di riferimento",
         "Nota"
       ],
       "rows": [
@@ -365,8 +367,8 @@
         "Richieste accolte",
         "Richieste non accolte",
         "In attesa di conferma",
-        "Importo accolto",
-        "Tariffa di riferimento",
+        "Importo rimborsi retta",
+        "Retta di riferimento",
         "Nota"
       ]
     }
