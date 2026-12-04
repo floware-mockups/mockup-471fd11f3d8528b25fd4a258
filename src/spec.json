@@ -1,0 +1,378 @@
+{
+  "title": "Gestione dei rimborsi mensa",
+  "description": "Elenco delle richieste, conferma delle assenze da parte della cooperativa e calcolo del rimborso. Ogni domanda riceve una risposta entro 30 giorni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-rimborso",
+      "title": "Richieste di rimborso",
+      "description": "Controlla le domande, le scadenze e i dati confermati dalla cooperativa. Il rimborso è pari al 50% della tariffa se l'alunno è assente per malattia per almeno metà del mese.",
+      "metrics": [
+        {
+          "label": "Domande da controllare",
+          "value": "8"
+        },
+        {
+          "label": "In attesa della cooperativa",
+          "value": "3"
+        },
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Rimborsi da pagare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Iscrizione",
+        "Alunno",
+        "Scuola",
+        "Mese richiesto",
+        "Assenze confermate",
+        "Rimborso",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RMB-2041",
+          "IS-381",
+          "Nubi Riva",
+          "Nido Lumo",
+          "05/2025",
+          "12 giorni",
+          "€ 92,00",
+          "Da verificare"
+        ],
+        [
+          "RMB-2042",
+          "IS-427",
+          "Vela Sera",
+          "Nido Lumo",
+          "05/2025",
+          "11 giorni",
+          "€ 84,00",
+          "In attesa cooperativa"
+        ],
+        [
+          "RMB-2043",
+          "IS-309",
+          "Lumo Duna",
+          "Nido Nubi",
+          "05/2025",
+          "13 giorni",
+          "€ 96,00",
+          "Accolta"
+        ],
+        [
+          "RMB-2044",
+          "IS-512",
+          "Riva Vela",
+          "Nido Nubi",
+          "05/2025",
+          "8 giorni",
+          "€ 0,00",
+          "Non accolta"
+        ],
+        [
+          "RMB-2045",
+          "IS-288",
+          "Sera Nubi",
+          "Nido Lumo",
+          "06/2025",
+          "Da confermare",
+          "Da calcolare",
+          "In attesa cooperativa"
+        ],
+        [
+          "RMB-2046",
+          "IS-601",
+          "Duna Lumo",
+          "Nido Vela",
+          "06/2025",
+          "10 giorni",
+          "€ 78,00",
+          "Da verificare"
+        ],
+        [
+          "RMB-2047",
+          "IS-355",
+          "Vela Riva",
+          "Nido Vela",
+          "06/2025",
+          "14 giorni",
+          "€ 102,00",
+          "Accolta"
+        ],
+        [
+          "RMB-2048",
+          "IS-490",
+          "Nubi Sera",
+          "Nido Nubi",
+          "06/2025",
+          "Da confermare",
+          "Da calcolare",
+          "In attesa cooperativa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Iscrizione",
+        "Alunno",
+        "Scuola",
+        "Mese richiesto",
+        "Assenze confermate",
+        "Rimborso",
+        "Stato"
+      ]
+    },
+    {
+      "id": "conferme-cooperativa",
+      "title": "Conferme della cooperativa",
+      "description": "Invia la richiesta di verifica e registra la risposta sulle presenze e sulle assenze per malattia.",
+      "metrics": [
+        {
+          "label": "Da inviare",
+          "value": "2"
+        },
+        {
+          "label": "In attesa di risposta",
+          "value": "3"
+        },
+        {
+          "label": "Risposte ricevute",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Scuola",
+        "Mese richiesto",
+        "Richiesta inviata il",
+        "Risposta ricevuta il",
+        "Giorni di assenza",
+        "Nota della cooperativa",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RMB-2041",
+          "Nido Lumo",
+          "05/2025",
+          "03/06/2025",
+          "—",
+          "—",
+          "Richiesta da inviare",
+          "Da inviare"
+        ],
+        [
+          "RMB-2042",
+          "Nido Lumo",
+          "05/2025",
+          "02/06/2025",
+          "—",
+          "—",
+          "In attesa",
+          "In attesa"
+        ],
+        [
+          "RMB-2043",
+          "Nido Nubi",
+          "05/2025",
+          "30/05/2025",
+          "04/06/2025",
+          "13",
+          "Assenze per malattia confermate",
+          "Ricevuta"
+        ],
+        [
+          "RMB-2044",
+          "Nido Nubi",
+          "05/2025",
+          "29/05/2025",
+          "03/06/2025",
+          "8",
+          "Assenze sotto la metà del mese",
+          "Ricevuta"
+        ],
+        [
+          "RMB-2045",
+          "Nido Lumo",
+          "06/2025",
+          "—",
+          "—",
+          "—",
+          "Richiesta da inviare",
+          "Da inviare"
+        ],
+        [
+          "RMB-2046",
+          "Nido Vela",
+          "06/2025",
+          "02/06/2025",
+          "—",
+          "—",
+          "In attesa",
+          "In attesa"
+        ],
+        [
+          "RMB-2047",
+          "Nido Vela",
+          "06/2025",
+          "01/06/2025",
+          "05/06/2025",
+          "14",
+          "Assenze per malattia confermate",
+          "Ricevuta"
+        ],
+        [
+          "RMB-2048",
+          "Nido Nubi",
+          "06/2025",
+          "03/06/2025",
+          "—",
+          "—",
+          "In attesa",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Scuola",
+        "Mese richiesto",
+        "Richiesta inviata il",
+        "Risposta ricevuta il",
+        "Giorni di assenza",
+        "Nota della cooperativa",
+        "Stato"
+      ]
+    },
+    {
+      "id": "andamento-rimborsi",
+      "title": "Andamento dei rimborsi",
+      "description": "Confronta le richieste ricevute e quelle accolte mese per mese, insieme agli importi calcolati.",
+      "metrics": [
+        {
+          "label": "Richieste ricevute",
+          "value": "24"
+        },
+        {
+          "label": "Richieste accolte",
+          "value": "15"
+        },
+        {
+          "label": "Totale da rimborsare",
+          "value": "€ 1.284,00"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Richieste ricevute",
+        "Richieste accolte",
+        "Richieste non accolte",
+        "In attesa di conferma",
+        "Importo accolto",
+        "Tariffa di riferimento",
+        "Nota"
+      ],
+      "rows": [
+        [
+          "01/2025",
+          "4",
+          "2",
+          "1",
+          "1",
+          "€ 168,00",
+          "€ 84,00",
+          "Una conferma in ritardo"
+        ],
+        [
+          "02/2025",
+          "3",
+          "2",
+          "1",
+          "0",
+          "€ 176,00",
+          "€ 88,00",
+          "Controlli conclusi"
+        ],
+        [
+          "03/2025",
+          "5",
+          "3",
+          "1",
+          "1",
+          "€ 264,00",
+          "€ 88,00",
+          "Una risposta ricevuta dopo il termine"
+        ],
+        [
+          "04/2025",
+          "4",
+          "3",
+          "1",
+          "0",
+          "€ 270,00",
+          "€ 90,00",
+          "Controlli conclusi"
+        ],
+        [
+          "05/2025",
+          "4",
+          "3",
+          "0",
+          "1",
+          "€ 276,00",
+          "€ 92,00",
+          "Una conferma in attesa"
+        ],
+        [
+          "06/2025",
+          "4",
+          "2",
+          "1",
+          "1",
+          "€ 184,00",
+          "€ 92,00",
+          "Due conferme in attesa"
+        ],
+        [
+          "07/2025",
+          "0",
+          "0",
+          "0",
+          "0",
+          "€ 0,00",
+          "€ 92,00",
+          "Nessuna domanda registrata"
+        ],
+        [
+          "08/2025",
+          "0",
+          "0",
+          "0",
+          "0",
+          "€ 0,00",
+          "€ 92,00",
+          "Nessuna domanda registrata"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Richieste ricevute",
+        "Richieste accolte",
+        "Richieste non accolte",
+        "In attesa di conferma",
+        "Importo accolto",
+        "Tariffa di riferimento",
+        "Nota"
+      ]
+    }
+  ],
+  "theme": {
+    "palette": "petrolio",
+    "fonts": "alta-leggibilita"
+  }
+}
